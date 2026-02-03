@@ -52,11 +52,10 @@ app.*.map.json
 web/
 android/build/
 android/.gradle/
-ios/buid/
-linus/build/
+ios/build/
+linux/build/
 macos/build/
-windows/build
-ios/Flutter/
+windows/build/
 ios/Runner.xcodeproj/project.xworkspace/
 /android/app/debug/
 /android/app/profile/
